@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vocabulario Ropa y Accesorios</title>
+<style>
+    /* ESTILOS BASE Y FUENTE */
+    body { 
+        font-family: 'Inter', Arial, sans-serif; 
+        padding: 20px; 
+        background-color: #f4f4f4; 
+    }
+    
+    /* ESTILOS DE LA TABLA */
+    .vocab-table {
+        width: 100%;
+        max-width: 900px; 
+        margin: 20px auto; 
+        border-collapse: collapse;
+        background-color: white;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        border-radius: 8px;
+        overflow: hidden; 
+    }
+    
+    .vocab-table th, .vocab-table td {
+        padding: 15px;
+        text-align: left;
+        border-bottom: 1px solid #ddd;
+        vertical-align: middle;
+    }
+    
+    .vocab-table th {
+        background-color: #2c3e50;
+        color: white;
+        text-transform: uppercase;
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+    
+    .vocab-table tr:nth-child(even):not(.category-row) { background-color: #f9f9f9; }
+    .vocab-table tr:hover:not(.category-row) { background-color: #f1f1f1; }
+
+    /* Columnas específicas */
+    .col-audio { text-align: center; width: 80px; }
+    .col-spanish { color: #555; }
+
+    /* Fila de categoría */
+    .category-row td {
+        background-color: #ecf0f1;
+        font-weight: bold;
+        text-align: center;
+        font-size: 1.1em;
+        padding: 10px;
+        border-bottom: 2px solid #bdc3c7;
+        color: #2c3e50;
+    }
+
+    /* ESTILO DEL BOTÓN PLAY */
+    .play-btn {
+        background-color: #3498db;
+        color: white;
+        border: none;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        transition: transform 0.1s, background-color 0.2s;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    }
+    
+    .play-btn:hover { background-color: #2980b9; transform: scale(1.1); }
+    .play-btn:active { transform: scale(0.95); }
+    
+    .play-btn svg { width: 16px; height: 16px; fill: white; margin-left: 2px; }
+    
+</style>
+</head>
+<body>
+
+<table class="vocab-table">
+    <thead>
+        <tr>
+            <th>ENGLISH</th>
+            <th class="col-audio">AUDIO</th>
+            <th>ESPA&Ntilde;OL</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr class="category-row"><td colspan="3">Ropa Exterior</td></tr>
+        
+        <tr><td>Anorak</td><td class="col-audio"><audio id="aud-anorak" src="anorak.mp3"></audio><button class="play-btn" onclick="playAudio('aud-anorak')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Anorak</td></tr>
+        <tr><td>Blazer</td><td class="col-audio"><audio id="aud-blazer" src="blazer.mp3"></audio><button class="play-btn" onclick="playAudio('aud-blazer')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Americana</td></tr>
+        <tr><td>Coat</td><td class="col-audio"><audio id="aud-coat" src="coat.mp3"></audio><button class="play-btn" onclick="playAudio('aud-coat')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Abrigo</td></tr>
+        <tr><td>Cardigan</td><td class="col-audio"><audio id="aud-cardigan" src="cardigan.mp3"></audio><button class="play-btn" onclick="playAudio('aud-cardigan')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Rebeca</td></tr>
+        <tr><td>Jacket</td><td class="col-audio"><audio id="aud-jacket" src="jacket.mp3"></audio><button class="play-btn" onclick="playAudio('aud-jacket')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Chaqueta</td></tr>
+        <tr><td>Raincoat</td><td class="col-audio"><audio id="aud-raincoat" src="raincoat.mp3"></audio><button class="play-btn" onclick="playAudio('aud-raincoat')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Impermeable</td></tr>
+        <tr><td>Suit</td><td class="col-audio"><audio id="aud-suit" src="suit.mp3"></audio><button class="play-btn" onclick="playAudio('aud-suit')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Traje de chaqueta</td></tr>
+        <tr><td>Tracksuit</td><td class="col-audio"><audio id="aud-tracksuit" src="tracksuit.mp3"></audio><button class="play-btn" onclick="playAudio('aud-tracksuit')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Ch&aacute;ndal</td></tr>
+
+        <tr class="category-row"><td colspan="3">Partes Superiores</td></tr>
+
+        <tr><td>Blouse</td><td class="col-audio"><audio id="aud-blouse" src="blouse.mp3"></audio><button class="play-btn" onclick="playAudio('aud-blouse')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Blusa</td></tr>
+        <tr><td>Dress</td><td class="col-audio"><audio id="aud-dress" src="dress.mp3"></audio><button class="play-btn" onclick="playAudio('aud-dress')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Vestido</td></tr>
+        <tr><td>Hoodie</td><td class="col-audio"><audio id="aud-hoodie" src="hoodie.mp3"></audio><button class="play-btn" onclick="playAudio('aud-hoodie')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Sudadera con capucha</td></tr>
+        <tr><td>Jumper</td><td class="col-audio"><audio id="aud-jumper" src="jumper.mp3"></audio><button class="play-btn" onclick="playAudio('aud-jumper')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Jersey (UK)</td></tr>
+        <tr><td>Shirt</td><td class="col-audio"><audio id="aud-shirt" src="shirt.mp3"></audio><button class="play-btn" onclick="playAudio('aud-shirt')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Camisa</td></tr>
+        <tr><td>Sweater</td><td class="col-audio"><audio id="aud-sweater" src="sweater.mp3"></audio><button class="play-btn" onclick="playAudio('aud-sweater')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Su&eacute;ter / Jersey</td></tr>
+        <tr><td>T-shirt</td><td class="col-audio"><audio id="aud-t_shirt" src="t_shirt.mp3"></audio><button class="play-btn" onclick="playAudio('aud-t_shirt')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Camiseta</td></tr>
+
+        <tr class="category-row"><td colspan="3">Partes Inferiores</td></tr>
+
+        <tr><td>Jeans</td><td class="col-audio"><audio id="aud-jeans" src="jeans.mp3"></audio><button class="play-btn" onclick="playAudio('aud-jeans')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Vaqueros</td></tr>
+        <tr><td>Leggings</td><td class="col-audio"><audio id="aud-leggings" src="leggings.mp3"></audio><button class="play-btn" onclick="playAudio('aud-leggings')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Mallas</td></tr>
+        <tr><td>Pants (US)</td><td class="col-audio"><audio id="aud-pants" src="pants.mp3"></audio><button class="play-btn" onclick="playAudio('aud-pants')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Pantalones</td></tr>
+        <tr><td>Shorts</td><td class="col-audio"><audio id="aud-shorts" src="shorts.mp3"></audio><button class="play-btn" onclick="playAudio('aud-shorts')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Pantalones cortos</td></tr>
+        <tr><td>Skirt</td><td class="col-audio"><audio id="aud-skirt" src="skirt.mp3"></audio><button class="play-btn" onclick="playAudio('aud-skirt')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Falda</td></tr>
+        <tr><td>Trousers (UK)</td><td class="col-audio"><audio id="aud-trousers" src="trousers.mp3"></audio><button class="play-btn" onclick="playAudio('aud-trousers')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Pantalones</td></tr>
+        
+        <tr class="category-row"><td colspan="3">Calzado y Ropa Interior</td></tr>
+
+        <tr><td>Boots</td><td class="col-audio"><audio id="aud-boots" src="boots.mp3"></audio><button class="play-btn" onclick="playAudio('aud-boots')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Botas</td></tr>
+        <tr><td>Bra</td><td class="col-audio"><audio id="aud-bra" src="bra.mp3"></audio><button class="play-btn" onclick="playAudio('aud-bra')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Sujetador</td></tr>
+        <tr><td>Flip-flops</td><td class="col-audio"><audio id="aud-flip_flops" src="flip_flops.mp3"></audio><button class="play-btn" onclick="playAudio('aud-flip_flops')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Chanclas</td></tr>
+        <tr><td>Sandals</td><td class="col-audio"><audio id="aud-sandals" src="sandals.mp3"></audio><button class="play-btn" onclick="playAudio('aud-sandals')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Sandalias</td></tr>
+        <tr><td>Shoes</td><td class="col-audio"><audio id="aud-shoes" src="shoes.mp3"></audio><button class="play-btn" onclick="playAudio('aud-shoes')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Zapatos</td></tr>
+        <tr><td>Slippers</td><td class="col-audio"><audio id="aud-slippers" src="slippers.mp3"></audio><button class="play-btn" onclick="playAudio('aud-slippers')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Zapatillas de casa</td></tr>
+        <tr><td>Sneakers (US) / Trainers (UK)</td><td class="col-audio"><audio id="aud-sneakers" src="sneakers.mp3"></audio><button class="play-btn" onclick="playAudio('aud-sneakers')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Zapatillas deportivas</td></tr>
+        <tr><td>Socks</td><td class="col-audio"><audio id="aud-socks" src="socks.mp3"></audio><button class="play-btn" onclick="playAudio('aud-socks')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Calcetines</td></tr>
+        <tr><td>Tights</td><td class="col-audio"><audio id="aud-tights" src="tights.mp3"></audio><button class="play-btn" onclick="playAudio('aud-tights')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Medias / Panties</td></tr>
+        <tr><td>Underwear</td><td class="col-audio"><audio id="aud-underwear" src="underwear.mp3"></audio><button class="play-btn" onclick="playAudio('aud-underwear')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Ropa interior</td></tr>
+        
+        <tr class="category-row"><td colspan="3">Accesorios y Otros</td></tr>
+
+        <tr><td>Accessories</td><td class="col-audio"><audio id="aud-accessories" src="accessories.mp3"></audio><button class="play-btn" onclick="playAudio('aud-accessories')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Accesorios</td></tr>
+        <tr><td>Belt</td><td class="col-audio"><audio id="aud-belt" src="belt.mp3"></audio><button class="play-btn" onclick="playAudio('aud-belt')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Cintur&oacute;n</td></tr>
+        <tr><td>Cap</td><td class="col-audio"><audio id="aud-cap" src="cap.mp3"></audio><button class="play-btn" onclick="playAudio('aud-cap')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Gorra</td></tr>
+        <tr><td>Costume</td><td class="col-audio"><audio id="aud-costume" src="costume.mp3"></audio><button class="play-btn" onclick="playAudio('aud-costume')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Disfraz</td></tr>
+        <tr><td>Earrings</td><td class="col-audio"><audio id="aud-earrings" src="earrings.mp3"></audio><button class="play-btn" onclick="playAudio('aud-earrings')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Pendientes</td></tr>
+        <tr><td>Glasses</td><td class="col-audio"><audio id="aud-glasses" src="glasses.mp3"></audio><button class="play-btn" onclick="playAudio('aud-glasses')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Gafas</td></tr>
+        <tr><td>Gloves</td><td class="col-audio"><audio id="aud-gloves" src="gloves.mp3"></audio><button class="play-btn" onclick="playAudio('aud-gloves')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Guantes</td></tr>
+        <tr><td>Hat</td><td class="col-audio"><audio id="aud-hat" src="hat.mp3"></audio><button class="play-btn" onclick="playAudio('aud-hat')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Sombrero</td></tr>
+        <tr><td>Necklace</td><td class="col-audio"><audio id="aud-necklace" src="necklace.mp3"></audio><button class="play-btn" onclick="playAudio('aud-necklace')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Collar</td></tr>
+        <tr><td>Pajamas (US) / Pyjamas (UK)</td><td class="col-audio"><audio id="aud-pajamas" src="pajamas.mp3"></audio><button class="play-btn" onclick="playAudio('aud-pajamas')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Pijama</td></tr>
+        <tr><td>Ring</td><td class="col-audio"><audio id="aud-ring" src="ring.mp3"></audio><button class="play-btn" onclick="playAudio('aud-ring')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Anillo</td></tr>
+        <tr><td>Scarf</td><td class="col-audio"><audio id="aud-scarf" src="scarf.mp3"></audio><button class="play-btn" onclick="playAudio('aud-scarf')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Bufanda</td></tr>
+        <tr><td>Sleeves</td><td class="col-audio"><audio id="aud-sleeves" src="sleeves.mp3"></audio><button class="play-btn" onclick="playAudio('aud-sleeves')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Mangas</td></tr>
+        <tr><td>Sunglasses</td><td class="col-audio"><audio id="aud-sunglasses" src="sunglasses.mp3"></audio><button class="play-btn" onclick="playAudio('aud-sunglasses')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Gafas de sol</td></tr>
+        <tr><td>Swimsuit</td><td class="col-audio"><audio id="aud-swimsuit" src="swimsuit.mp3"></audio><button class="play-btn" onclick="playAudio('aud-swimsuit')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Traje de ba&ntilde;o</td></tr>
+        <tr><td>Tie</td><td class="col-audio"><audio id="aud-tie" src="tie.mp3"></audio><button class="play-btn" onclick="playAudio('aud-tie')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Corbata</td></tr>
+        <tr><td>Watch</td><td class="col-audio"><audio id="aud-watch" src="watch.mp3"></audio><button class="play-btn" onclick="playAudio('aud-watch')"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></td><td class="col-spanish">Reloj de pulsera</td></tr>
+        
+    </tbody>
+</table>
+
+<script>
+    /**
+     * Función mejorada para reproducir audio, manejando la pausa de otros audios
+     * y las promesas de reproducción (para evitar errores en algunos navegadores).
+     */
+    function playAudio(id) {
+        var audio = document.getElementById(id);
+
+        if (!audio) {
+            console.error("Audio element not found with ID: " + id);
+            return;
+        }
+        
+        // 1. Pausar y reiniciar todos los demás audios
+        document.querySelectorAll('audio').forEach(function(el) {
+            if(el !== audio && !el.paused) {
+                el.pause();
+                el.currentTime = 0;
+            }
+        });
+
+        // 2. Reproducir o pausar el seleccionado
+        if (audio.paused || audio.currentTime === 0) {
+            // Reproducir desde el inicio
+            audio.currentTime = 0; 
+            var playPromise = audio.play();
+            
+            // Manejar errores de promesa (común en navegadores por permisos)
+            if (playPromise !== undefined) {
+                playPromise.catch(error => {
+                    console.error("Playback failed (check file path and browser restrictions): ", error);
+                });
+            }
+        } else {
+            // Si está sonando, pausar y volver al inicio (para un 'reset')
+            audio.pause();
+            audio.currentTime = 0;
+        }
+    }
+</script>
+
+</body>
+</html>
